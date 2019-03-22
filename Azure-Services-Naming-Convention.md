@@ -40,7 +40,7 @@ The following table defines the abbreviation that should be used for each azure 
 | Abbr | Resource Type| 
 | - | - |
 | rg | Resource Group |
-| adsp | Active Directory Service Principal |
+| sp | Active Directory Service Principal |
 | vm | Virtual Machine |
 | vmss | Virtual Machine Scale Sets |
 | aks | Kubernetes Service |
