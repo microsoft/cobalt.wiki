@@ -1,4 +1,4 @@
-This page documents documents what is expected to be completed for each story/issue for it to be considered done.
+This page documents what is expected to be completed for each story/issue for it to be considered done.
 
 1. Code changes reviewed
 2. Existing documentation is updated (readme, .md's, and/or wiki pages)
