@@ -9,3 +9,4 @@ This page documents what is expected to be completed for each story/issue for it
 7. Build and deployment of change is automated
 8. Build completes successfully
 9. Deployment completes successfully
+10. Smoke test production deployment
