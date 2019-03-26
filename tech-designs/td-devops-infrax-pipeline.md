@@ -8,7 +8,7 @@ The following document describes the intended implementation CI/CD pipeline.
 
 The following sequence illustrates the stream for a PR from commit to production. It is intended to show the workflow in its entirity assuming validations pass at each stage.
 
-[[/images/cobalt-devops-pipeline-happy-path.png]]
+[[images/cobalt-devops-pipeline-happy-path.png]]
 
 ### Pull Request Validation Fails
 
