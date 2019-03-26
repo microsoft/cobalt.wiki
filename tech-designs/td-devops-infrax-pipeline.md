@@ -14,7 +14,7 @@ The following sequence illustrates the stream for a PR from commit to production
 
 When the pull request validation fails, the pr should be blocked. The contributor should then be notified that the validation failed. The contributor would investigate and push a fix for the validation error. The reviewer should review the fix provided. The pr validation will be repeated. Assuming the validation passes the flow would then continue on as illustrated in the happy path example.
 
-![alt text](./img/cobalt-devops-pipeline-pr-fail.png)
+[[images/cobalt-devops-pipeline-pr-fail.png]]
 
 ### Master Validation Fails
 
@@ -22,7 +22,7 @@ If the automated tests fail upon merging a PR to master, master will now be in a
 
 Once the failure occurs, a new defect/bug issue should be created. This issue should be prioritized above all other work as its blocking all other work. Swarm if necessary. The issue once created would repeat the PR workflow illustrated in the happy path sequence above. This would repeate until tests pass in master again. Once tests pass in master, merges from other work can continue
 
-![alt text](./img/cobalt-devops-pipeline-master-fail.png)
+[[images/cobalt-devops-pipeline-master-fail.png]]
 
 ## Versioning
 
