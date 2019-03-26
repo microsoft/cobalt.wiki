@@ -10,9 +10,8 @@ The infrastructure deployed will first be divided between infrastructure that is
 
 Domain infrastructure would be used by multiple applications and environments. Examples of domain infrastructure would be Container Registry and Service Principals.
 
-Multiplicity -> **1 instance per domain**
-Deployment Access Required -> User Access Administrator
-Expected Owners -> Operations Team
+- Multiplicity -> **1 instance per domain**
+- Deployment Access Required -> User Access Administrator
 
 The domain infrastructure requires the highest level of access to the Azure Tenant and Subscription. Due to the elevated privilege requirement, its expected the the deployment is done manually by teams that have (or near) Owner level privileges to subscriptions. Additionally, since this has the lowest multiplicity its expected the deployment would be infrequent.
 
@@ -20,11 +19,8 @@ The domain infrastructure requires the highest level of access to the Azure Tena
 
 Platform infrastructure would be used by multiple applications within the same environment. Examples of this type of infrastructure would be Virtual Networks and Key Vault.
 
-Multiplicity -> **1 instance per domain and environment**
-Deployment Access Required -> Network Contributor
-Expected Owners -> Core/Platform Services and/or Architecture Team
-
-Its expected that the templates for this type of infrastructure would be managed by teams dedicated to developing and managing resources utilized by multiple apps across the enterprise. This would be typically an architecture team or platform/core services organization whose purpose is to expedite bootstrapping/onboarding applications onto the enterprise's cloud architecture.
+- Multiplicity -> **1 instance per domain and environment**
+- Deployment Access Required -> Network Contributor
 
 The environment infrastructure requires slightly elevated privileges to manage network resources such as the virtual network and/or express route. Since its expected that every environment will require an instance of this infrastructure, the deployment should be automated.
 
@@ -32,11 +28,8 @@ The environment infrastructure requires slightly elevated privileges to manage n
 
 App infrastructure would be provisioned to serve a single application within the same environment. Examples of this type of infrastructure would be Web App, App Service Plan, and Application Gateway.
 
-Multiplicity -> **1 instance per domain, environment, and app**
-Deployment Access Required -> Contributor
-Expected Owners -> Core/Platform Services and/or Architecture Team
-
-This infrastructure is expected to be managed by the same teams managing the platform infrastructure. However, due to the difference in multiplicity, the inputs are different and are separated into a different group of templates.
+- Multiplicity -> **1 instance per domain, environment, and app**
+- Deployment Access Required -> Contributor
 
 Since its expected that there will be the most instances of this infrastructure deployed of any of the types, the deployment will be automated.
 
