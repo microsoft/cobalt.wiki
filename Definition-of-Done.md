@@ -10,3 +10,5 @@ This page documents what is expected to be completed for each story/issue for it
 8. Build completes successfully
 9. Deployment completes successfully
 10. Smoke test production deployment (todo: clarify if this is demo env to demonstrate project capabilities)
+
+todo: add more detailed explanation of whats expected in each bullet item
