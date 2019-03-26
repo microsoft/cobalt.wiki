@@ -1,4 +1,4 @@
-# Tech Design - Infrastrucutre Templates
+# Tech Design - Infrastrucutre Templates (WIP | Still In Review)
 
 This document describes the direction of the infrastructure template structure.
 
