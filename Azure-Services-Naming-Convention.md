@@ -27,11 +27,12 @@ This approach could be used in combination with the hash method. The hash used c
 
 ### Examples
 
-#### core-usea-rg-1Ab3ea9
-The core module's East US resource group. Suffix in this example uses a hash to qualify the name
+#### cblt-usea-rg-stage
+The resource group in East US for an app named cblt in a staging environment
 
-#### cmptuswestgdevmsft
-The compute module's West US storage account. The suffix in this case is a string that indicates the environment and org to which the storage account belongs. Since storage accounts do not support hyphens, the segments are concatenated without hyphens.
+#### cbltuseastgstagelogs
+A storage account in East US used by an app named cblt to capture logs in a staging environment.
+Since storage accounts do not support hyphens, the segments are concatenated without hyphens.
 
 ## Resource Type Abbreviations
 
