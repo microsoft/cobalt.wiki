@@ -6,4 +6,4 @@ Here is a diagram of how Azure Monitoring is expressed from within Cobalt:
 
 The [Cobalt App Insights Module](../app-insights) module leverages an _**Azure Monitor**_ service called [application insights](https://www.terraform.io/docs/providers/azurerm/r/application_insights.html).
 
-The [Cobalt App Monitoring Module](../app-monitoring) module directly leverages the _**Azure Monitor**_ for best practices that come out of the box for some Cobalt Templates.
+The [Cobalt App Monitoring Module](../app-monitoring) module directly leverages the _**Azure Monitor**_ for best practices to be referenced out of the box by Cobalt Templates.
